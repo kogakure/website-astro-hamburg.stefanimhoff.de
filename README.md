@@ -1,6 +1,3 @@
-[![Live](https://img.shields.io/badge/live-hamburg.stefanimhoff.de-green.svg)](https://hamburg.stefanimhoff.de/)
-![Maintenance](https://img.shields.io/maintenance/yes/2027.svg)
-
 # hamburg.stefanimhoff.de
 
 This is the source of my [walking journal](https://hamburg.stefanimhoff.de/), built
